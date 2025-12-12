@@ -1,0 +1,12 @@
+{
+  "id": "obsidian-tasks-extension-example-plugin",
+  "name": "Tasks Extension Example",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "An example plugin that extends the functionality of the Tasks plugin for Obsidian.",
+  "helpUrl": "https://publish.obsidian.md/tasks/",
+  "author": "Sam Bland",
+  "authorUrl": "https://github.com/sambland",
+  "fundingUrl": "https://github.com/sponsors/sambland",
+  "isDesktopOnly": false
+}
