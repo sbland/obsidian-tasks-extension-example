@@ -44,7 +44,7 @@
     "async-mutex": "^0.5.0",
     "builtin-modules": "^3.3.0",
     "esbuild": "0.15.6",
-    "esbuild-sass-plugin": "^3.2.0",
+    "esbuild-sass-plugin": "^3.3.1",
     "esbuild-svelte": "^0.8.2",
     "eslint": "^8.57.0",
     "eslint-config-prettier": "^8.8.0",
